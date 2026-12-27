@@ -1,5 +1,12 @@
 # Beacon UI（信标）
 
+> ### 📢 已搬到官网，持续更新中
+> **官网和最新版：[vickydu.cn/beacon](https://vickydu.cn/beacon/buy.html?lang=zh&p=u60)**，支持中兴 U60 Pro 和 Top Flow，基础版免费。
+>
+> [U60 Pro 安装教程](https://vickydu.cn/beacon/guide/install-u60-pro.html)　·　[Top Flow 安装教程](https://vickydu.cn/beacon/guide/install-top-flow.html)　·　[全部教程](https://vickydu.cn/beacon/guide/index.html)
+>
+> 本仓库只保留旧版源码（v1.4.6），不再更新，下面的说明也是按旧版写的，功能和安装方法以官网为准。
+
 **给中兴 U60 Pro 换一套真正好用的屏幕界面。** 免费、开源（MIT）、不用电脑也能装。
 
 Beacon UI 是 ZTE U60 Pro（SDX 系列 5G MiFi）前面板屏幕界面的 clean-room 开源实现：把原厂那块只会显示电量和信号格的小屏，变成一块能看信号质量、频段小区、实时速率、流量、电池、附近基站，还能锁频、测速、管 WiFi 的仪表盘。基于 [u60pro-devui](https://github.com/33333s/u60pro-devui) 继续开发，沿用 MIT 许可证。
